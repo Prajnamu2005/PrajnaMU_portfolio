@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" >
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prajna M U — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <aside class="sidebar" aria-label="Primary">
+    <nav class="side-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-section="home" title="Home" aria-controls="home" aria-selected="true"><i class="fa-solid fa-house"></i></button>
+      <button class="nav-link" data-section="education" title="Education" aria-controls="education" aria-selected="false"><i class="fa-solid fa-graduation-cap"></i></button>
+      <button class="nav-link" data-section="skills" title="Skills" aria-controls="skills" aria-selected="false"><i class="fa-solid fa-code"></i></button>
+      <button class="nav-link" data-section="certifications" title="Certifications" aria-controls="certifications" aria-selected="false"><i class="fa-solid fa-certificate"></i></button>
+      <button class="nav-link" data-section="projects" title="Projects" aria-controls="projects" aria-selected="false"><i class="fa-solid fa-briefcase"></i></button>
+      <button class="nav-link" data-section="contact" title="Contact" aria-controls="contact" aria-selected="false"><i class="fa-solid fa-envelope"></i></button>
+    </nav>
+  </aside>
+
+  <main class="main" id="main-content" tabindex="-1">
+    <section id="home" class="page page-section active" role="tabpanel" tabindex="0" aria-label="Home">
+      <div class="home-container centered-content">
+        <div class="hero-name-box animated-gradient expanded-name-box">
+          <p class="intro-line">Hello! I am</p>
+          <h1 class="main-name">Prajna M U</h1>
+        </div>
+        <div class="hero-info-box glassy equal-box">
+          <p>
+            I'm a passionate Computer Science & Engineering student, deeply interested in Web Development and UI/UX design. I love creating clean, engaging digital experiences and exploring innovative technologies.
+          </p>
+          <div class="home-buttons">
+            <button class="btn btn-scroll" data-scroll-to="projects">Explore My Work</button>
+            <button class="btn btn-scroll" data-scroll-to="contact">Contact Me</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="page page-section" role="tabpanel" tabindex="0" aria-label="Education">
+      <h2 class="section-title underline-only centered-text">Education</h2>
+      <div class="education-list vertical-education-boxes">
+        <div class="content-item glassy">
+          <div class="item-title">B.E. — Computer Science & Engineering</div>
+          <div class="item-sub">Vivekananda College Of Engineering & Technology, Puttur</div>
+          <div class="item-sub">CGPA: 9.25 | Expected Graduation: 2027</div>
+        </div>
+        <div class="content-item glassy">
+          <div class="item-title">Pre-University</div>
+          <div class="item-sub">Vivekananda Pre-University College, Puttur</div>
+          <div class="item-sub">2021–2023 | 93.5%</div>
+        </div>
+        <div class="content-item glassy">
+          <div class="item-title">SSLC</div>
+          <div class="item-sub">Vivekananda English Medium School, Puttur</div>
+          <div class="item-sub">2020–2021 | 96.7%</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="page page-section" role="tabpanel" tabindex="0" aria-label="Skills">
+      <h2 class="section-title underline-only centered-text">Skills</h2>
+      <div class="skills-grid small-boxes">
+        <div class="skill-card">
+          <i class="fa-brands fa-python skill-icon"></i>
+          <div class="skill-name">Python</div>
+        </div>
+        <div class="skill-card">
+          <i class="fa-solid fa-code skill-icon"></i>
+          <div class="skill-name">C / C++</div>
+        </div>
+        <div class="skill-card">
+          <i class="fa-solid fa-database skill-icon"></i>
+          <div class="skill-name">SQL</div>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-java skill-icon"></i>
+          <div class="skill-name">Java</div>
+        </div>
+      </div>
+      <h3 class="section-subtitle underline-only centered-text">Languages Known</h3>
+      <div class="languages-grid small-boxes no-icons-languages">
+        <div class="language-card">
+          <div class="language-name">English</div>
+        </div>
+        <div class="language-card">
+          <div class="language-name">Hindi</div>
+        </div>
+        <div class="language-card">
+          <div class="language-name">Kannada</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="page page-section" role="tabpanel" tabindex="0" aria-label="Certifications">
+      <h2 class="section-title underline-only centered-text">Certifications & Workshops</h2>
+      <div class="cert-list cert-list-tight">
+        <div class="cert-card glassy">Introduction to UI/UX — Infosys Springboard</div>
+        <div class="cert-card glassy">Data Structures & Algorithms — Infosys Springboard</div>
+        <div class="cert-card glassy">Database & SQL — Infosys Springboard</div>
+        <div class="cert-card glassy">Ethical Hacking Workshop — NITK Surathkal</div>
+        <div class="cert-card glassy">Build an AI-powered App — Vivekananda College of Engineering & Technology</div>
+      </div>
+    </section>
+
+    <section id="projects" class="page page-section" role="tabpanel" tabindex="0" aria-label="Projects">
+      <h2 class="section-title underline-only centered-text">Projects</h2>
+      <div class="projects-list">
+        <div class="project-card glassy">
+          <div class="proj-title" title="Voice-based UI for Geospatial Mapping">Voice-based UI for Geospatial Mapping</div>
+          <div class="proj-sub">Python / Leaflet / AI Integration</div>
+        </div>
+        <div class="project-card glassy project-portfolio">
+          <div class="proj-title" title="Portfolio Website">Portfolio Website</div>
+          <div class="proj-sub">HTML / CSS / JS</div>
+          <button class="proj-link btn-scroll" data-scroll-to="home">Visit Website</button>
+        </div>
+        <div class="project-card glassy">
+          <div class="proj-title" title="To-Do List with AI Integration">To-Do List with AI Integration</div>
+          <div class="proj-sub">Python / Flask / AI</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="page page-section" role="tabpanel" tabindex="0" aria-label="Contact">
+      <h2 class="section-title underline-only centered-text">Contact</h2>
+      <div class="contact-list center-text">
+        <a class="contact-card glassy" href="mailto:yourmail@example.com">
+          <i class="fa-solid fa-envelope card-icon"></i>
+          <div>
+            <div class="card-heading">Email</div>
+            <div class="card-sub">2005pajju@gmail.com</div>
+          </div>
+        </a>
+        <a class="contact-card glassy" href="https://www.linkedin.com" target="_blank" rel="noopener">
+          <i class="fa-brands fa-linkedin card-icon"></i>
+          <div>
+            <div class="card-heading">LinkedIn</div>
+            <div class="card-sub">linkedin.com/in/prajna-m-u-a0a00933b</div>
+          </div>
+        </a>
+        <a class="contact-card glassy" href="https://github.com" target="_blank" rel="noopener">
+          <i class="fa-brands fa-github card-icon"></i>
+          <div>
+            <div class="card-heading">GitHub</div>
+            <div class="card-sub">github.com/Prajnamu2005</div>
+          </div>
+        </a>
+       
+      </div>
+    </section>
+
+    <footer class="page-credit-centered">Designed & Developed by Prajna MU</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
